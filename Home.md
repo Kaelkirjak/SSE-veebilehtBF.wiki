@@ -1,5 +1,6 @@
 # Projekt
-Pealeht tutvustab kolme kohta Tartus, mida saab külastada, kui tahetakse "lõdvaks lasta". Seal on ka lühitutvustus kolmest kohast. Piltidele vajutades saab lähemalt tutvuda nende kolme kohaga milleks on Shooters, Club Illusion ja Forrest. Eesmärk on tutuvustada kohti külastajatele.
+Pealeht tutvustab kolme kohta Tartus, mida saab külastada, kui tahetakse "lõdvaks lasta". Nende kolme paiga kohta on ka pealehel toodud lühitutvustus. Klubide piltidele vajutades saab lähemalt tutvuda nende kohtadega. Tutvustamiseks valisime klubid Shootersi ja Club Illusioni ning elamusbaari Forresti. Eesmärk on tutvustada Tartu Ööelu suurimaid staare külastajatele, kes pole selle linna melu ja eluga veel kursis.
+
 # Tiim
 * Priit Pärn
 * Karen Saksakulm
@@ -13,3 +14,10 @@ Pealeht tutvustab kolme kohta Tartus, mida saab külastada, kui tahetakse "lõdv
 
 # Raskused
 * JavaScript oli ulakas tegelane, kes ei tahtnud sõna kuulata
+* Piltide paigutamine lehele tekitas omajagu peavalu
+
+# Õppisime
+* Elementide paigutamine lehtedel
+* Piltide suurendamine hiirekursori viimisel pildile
+* Automaatne fondi värvi muutmine
+* Box-shadowi loomine
