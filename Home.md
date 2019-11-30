@@ -21,3 +21,5 @@ Pealeht tutvustab kolme kohta Tartus, mida saab külastada, kui tahetakse "lõdv
 * Piltide suurendamine hiirekursori viimisel pildile
 * Automaatne fondi värvi muutmine
 * Box-shadowi loomine
+* JavaScripti siduma lehega
+
